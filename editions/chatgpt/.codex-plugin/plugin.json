@@ -1,0 +1,38 @@
+{
+  "interface": {
+    "brandColor": "#F97316",
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Business & Operations",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Give my startup a comprehensive business roast and rank the biggest commercial risks.",
+      "Act as Devil's Advocate on my riskiest business assumption.",
+      "Show me the Optimize My Business and Commercialize My Idea options."
+    ],
+    "developerName": "Ahmed Suleman",
+    "displayName": "Roast My Idea",
+    "logo": "./assets/logo.png",
+    "longDescription": "Develop your business in one conversation. Get a ten-category roast and five-dimensional assessment, defend your assumptions, improve the strategy, and build a route to first revenue. Roast My Idea draws on ten specialist business skills for financial analysis, market validation, commercialization, and final deliverables.",
+    "shortDescription": "Brutal feedback. Better ideas."
+  },
+  "name": "roast-my-idea",
+  "version": "1.3.0",
+  "description": "Roast My Idea — Brutal feedback. Better businesses. Multi-mode startup critique, unit economics, market sizing, commercialization, 5D scoring, and deliverable generation.",
+  "author": {
+    "name": "Ahmed Suleman"
+  },
+  "keywords": [
+    "startup",
+    "business-analysis",
+    "venture-capital",
+    "unit-economics",
+    "commercialization",
+    "strategy",
+    "pricing",
+    "business-plan"
+  ],
+  "license": "MIT",
+  "skills": "./skills"
+}

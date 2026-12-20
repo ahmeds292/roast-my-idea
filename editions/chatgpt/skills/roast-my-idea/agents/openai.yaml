@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roast My Idea"
+  short_description: "Roast, challenge, optimize, or commercialize a business idea"
+  default_prompt: "Optimize my business and help me find what is holding back profit or growth."
